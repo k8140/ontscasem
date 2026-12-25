@@ -852,7 +852,8 @@ int main(int argc, char *argv[])
 	pthread_create(&t_1, NULL, thread_1, NULL);
 	pthread_create(&t_2, NULL, thread_2, NULL);
 
-//	sleep(1000000);
+	// sleep(1000000);
+	
 	pthread_join(t_1, NULL);
 	pthread_join(t_2, NULL);
 
